@@ -11,21 +11,65 @@
             background-size: cover;
             text-align: center;
             font-family: Georgia, 'Times New Roman', Times, serif;
-        }
-        .box{
-            padding: 10px;
-        }
-       .box h4{
-            color: rgb(203, 122, 16);
-
+            margin: 0;
+            padding: 30px 0;
         }
         
-    </style>
 
-   
+    h2{
+        color: white;
+        text-align: center;
+        margin-bottom: 10px;
+    }
+
+    h3{
+        text-align: center;
+        background: white;
+        padding: 10px;
+        border-radius: 8px;
+        width: 250px;
+        margin: 10px auto;
+        box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    }
+
+    #cartCount{
+        color: #764ba2;
+        font-weight: bold;
+        font-size: 18px;
+    }
+
+
+    h4{
+        background: white;
+        padding: 10px;
+        border-radius: 8px;
+        width: 250px;
+        margin: 10px auto 5px auto;
+        text-align: center;
+        box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    }
+
+    button{
+        display: block;
+        margin: 5px auto 15px auto;
+        padding: 8px 15px;
+        border: none;
+        border-radius: 6px;
+        background-color: #ff9800;
+        color: white;
+        cursor: pointer;
+        transition: 0.3s;
+    }
+
+    button:hover{
+        background-color: #e68900;
+        transform: scale(1.05);
+    }
+</style>
+        
 </head>
 <body>
-    <div class="box">
+    
     <h2>Shopping Cart</h2>
     <h3>Cart items:<span id="cartCount">0</span></h3>
     <hr>
@@ -35,7 +79,7 @@
     <button onclick="addtocart()">add to cart</button>
     <h4>Product 3-watch</h4>
     <button onclick="addtocart()">add to cart</button>
-    </div>
+    
 
 
 
